@@ -1,4 +1,4 @@
-As of Bluepower 1.14 the Alloy Furnace supports Json datapack recipes.
+As of Bluepower for 1.14 the Alloy Furnace supports Json datapack recipes.
 
 **Example Recipe:**
 ```json
